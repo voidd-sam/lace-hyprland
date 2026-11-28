@@ -75,3 +75,6 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 })
 
 my_syntax_colors()
+
+-- paste with formatting
+vim.opt.clipboard = "unnamedplus"
