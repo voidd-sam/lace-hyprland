@@ -24,10 +24,6 @@ eval "$(zoxide init zsh)"
 eval "$(fzf --zsh)"
 
 
-
-# Created by `pipx` on 2026-07-29 11:09:00
-export PATH="$PATH:/home/sam/.local/bin"
-
 # set fzf to fd
 export FZF_DEFAULT_COMMAND="fd --type f --strip-cwd-prefix"
 export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
