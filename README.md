@@ -1,5 +1,7 @@
 <div align="center">
 
+  <img src="assets/logo.png" alt="lace hyprland" width="420">
+
 # lace-hyprland
 
 <img src="assets/preview1.png" alt="Desktop" width="100%"/>
