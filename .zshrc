@@ -23,9 +23,21 @@ eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
 eval "$(fzf --zsh)"
 
+
+
+# Created by `pipx` on 2026-07-29 11:09:00
+export PATH="$PATH:/home/sam/.local/bin"
+
 # set fzf to fd
 export FZF_DEFAULT_COMMAND="fd --type f --strip-cwd-prefix"
 export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
+
+
+# for llm gateway project
+export PYENV_ROOT="$HOME/.pyenv"
+[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
+eval "$(pyenv init -)"
+
 
 # Prevent concurrent write corruption
 setopt APPEND_HISTORY          # Append instead of overwrite
@@ -41,3 +53,4 @@ HISTSIZE=50000
 SAVEHIST=10000
 HISTFILE=~/.zsh_history
 
+export PATH="$HOME/.local/bin:$PATH"
