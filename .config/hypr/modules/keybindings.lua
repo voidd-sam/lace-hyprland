@@ -18,6 +18,9 @@ hl.bind(mainMod .. " + j", hl.dsp.layout("togglesplit")) -- dwindle only
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd("pkill rofi || rofi -show drun -show-icons"))
 hl.bind(mainMod .. " + l", hl.dsp.exec_cmd("hyprlock"))
 
+-- System-wide fullscreen toggle on F11
+hl.bind("F11", hl.dsp.window.fullscreen({ action = "toggle" }))
+
 -- CLIPBOARD --
 hl.bind(
 	mainMod .. " + v",
