@@ -2,9 +2,9 @@
 
   <img src="assets/logo-dark.svg" alt="lace hyprland" width="120">
 
-<img src="assets/preview1.png" alt="Desktop" width="100%"/>
+> A glass style Hyprland desktop. Blurred bar and launcher, translucent windows, one color palette for all, color palette generated from the wallpaper using pywal16.
 
-A glass style Hyprland desktop. Blurred bar and launcher, translucent windows, one color palette for all, color palette generated from the wallpaper using pywal16.
+<img src="assets/preview1.png" alt="Desktop" width="100%"/>
 
 </div>
 
