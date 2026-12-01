@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/logo.svg" alt="lace hyprland" width="120">
+  <img src="assets/logo-dark.svg" alt="lace hyprland" width="120">
 
 <img src="assets/preview1.png" alt="Desktop" width="100%"/>
 
