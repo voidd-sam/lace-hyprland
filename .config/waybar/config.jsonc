@@ -13,7 +13,7 @@
     "hyprland/window",
   ],
 
-  "modules-center": ["clock"],
+  "modules-center": ["clock", "custom/recording"],
 
   "modules-right": [
     "pulseaudio",
@@ -70,6 +70,13 @@
         "today": "<span color='#ffffff'><b><u>{}</u></b></span>",
       },
     },
+  },
+
+  "custom/recording": {
+    "exec": "~/.config/waybar/scripts/recording.sh",
+    "interval": 1,
+    "on-click": "pkill -INT -x wf-recorder",
+    "tooltip": false,
   },
 
   "pulseaudio": {

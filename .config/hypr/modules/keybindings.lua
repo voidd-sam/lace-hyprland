@@ -27,20 +27,19 @@ hl.bind(
 	hl.dsp.exec_cmd("cliphist list | rofi -dmenu -theme ~/.config/rofi/config.rasi | cliphist decode | wl-copy")
 )
 
--- SCREENSHOT--
---
-hl.bind(
-	"Print",
-	hl.dsp.exec_cmd(
-		[[FILE=~/Pictures/screenshot_$(date +%Y%m%d_%H%M%S).png; grim -g "$(slurp)" "$FILE" && cat "$FILE" | wl-copy]]
-	)
-)
-hl.bind(
-	"CTRL + SHIFT + S",
-	hl.dsp.exec_cmd(
-		[[FILE=~/Pictures/screenshot_$(date +%Y%m%d_%H%M%S).png; grim -g "$(slurp)" "$FILE" && cat "$FILE" | wl-copy]]
-	)
-)
+-- stop the selection overlay from fading into captures
+hl.layer_rule({ match = { namespace = "selection" }, no_anim = true })
+
+-- SCREENSHOT
+local screenshot =
+	[[FILE=~/Pictures/screenshot_$(date +%Y%m%d_%H%M%S).png; GEOM=$(slurp -w 0) && grim -g "$GEOM" "$FILE" && wl-copy < "$FILE"]]
+hl.bind("Print", hl.dsp.exec_cmd(screenshot))
+hl.bind("CTRL + SHIFT + S", hl.dsp.exec_cmd(screenshot))
+
+-- SCREEN RECORDING (press once to start, again to stop)
+local record =
+	[[pkill -INT -x wf-recorder || { GEOM=$(slurp -w 0) && wf-recorder -g "$GEOM" -f ~/Videos/recording_$(date +%Y%m%d_%H%M%S).mp4; }]]
+hl.bind("CTRL + SHIFT + R", hl.dsp.exec_cmd(record))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))

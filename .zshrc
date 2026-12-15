@@ -50,3 +50,9 @@ SAVEHIST=10000
 HISTFILE=~/.zsh_history
 
 export PATH="$HOME/.local/bin:$PATH"
+
+# KDE CONNECT (BROWSE THIS DEVICE)
+phone() {
+  local id=f4d492c36b7540528798955b53250a4d
+  kdeconnect-cli -d "$id" --mount && yazi "$(kdeconnect-cli -d "$id" --get-mount-point)/storage/emulated/0"
+}
