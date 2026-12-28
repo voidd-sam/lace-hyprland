@@ -7,7 +7,7 @@ configuration {
     cycle:               true;
     drun-display-format: "{name}";
     drun-match-fields:   "name,generic,exec,categories,keywords";
-    font:                "JetBrainsMono Nerd Font 11";
+    font:                "Inter 12";
     hover-select:        true;
     me-select-entry:     "MouseSecondary";
     me-accept-entry:     "MousePrimary";
@@ -53,7 +53,7 @@ mainbox {
  Left: wallpaper card. Size comes from padding (280px wide), height fills the window */
 img {
     expand:           false;
-    padding:          0px 160px;
+    padding:          0px 173px;
     border-radius:    14px;
     background-color: transparent;
     background-image: url("~/.cache/rofi-wall.png", height);
@@ -82,8 +82,8 @@ textbox-prompt {
 }
 
 entry {
-    placeholder:       "Search…";
-    placeholder-color: @muted;
+    placeholder:       "󰣇  Search…";
+    placeholder-color:  @background;
     cursor:            text;
     vertical-align:    0.5;
 }

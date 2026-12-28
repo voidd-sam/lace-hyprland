@@ -1,0 +1,13 @@
+* { background-color: transparent; text-color: #eeeeee; font: "Inter 12"; }
+window {
+    location: center; width: 260px; padding: 24px;
+    border: 1px solid; border-color: #ffffff1a; border-radius: 28px;
+    background-color: #0f0f1673;
+}
+mainbox  { children: [ message, listview ]; spacing: 20px; }
+message  { border: 0px; padding: 0px; }
+textbox  { horizontal-align: 0.5; }
+listview { lines: 1; fixed-height: false; scrollbar: false; border: 0px; padding: 0px; margin: 0px 36px; }
+element  { children: [ element-text ]; padding: 9px; border: 0px; border-radius: 19px; cursor: pointer; }
+element selected.normal { background-color: #ffffff1f; }
+element-text { background-color: transparent; horizontal-align: 0.5; cursor: inherit; }

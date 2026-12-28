@@ -30,11 +30,15 @@ hl.bind(
 -- stop the selection overlay from fading into captures
 hl.layer_rule({ match = { namespace = "selection" }, no_anim = true })
 
--- SCREENSHOT
+-- SCREENSHOT (freezes the screen, then you select)
 local screenshot =
-	[[FILE=~/Pictures/screenshot_$(date +%Y%m%d_%H%M%S).png; GEOM=$(slurp -w 0) && grim -g "$GEOM" "$FILE" && wl-copy < "$FILE"]]
+	[[hyprpicker -r -z & PICKER=$!; sleep 0.2; FILE=~/Pictures/screenshot_$(date +%Y%m%d_%H%M%S).png; GEOM=$(slurp -w 0) && grim -g "$GEOM" "$FILE" && wl-copy < "$FILE"; kill $PICKER]]
 hl.bind("Print", hl.dsp.exec_cmd(screenshot))
 hl.bind("CTRL + SHIFT + S", hl.dsp.exec_cmd(screenshot))
+
+-- LOCK SCREEN: full screen, no selection
+local lockshot = [[grim ~/Pictures/lock_$(date +%Y%m%d_%H%M%S).png]]
+hl.bind("SHIFT + Print", hl.dsp.exec_cmd(lockshot), { locked = true })
 
 -- SCREEN RECORDING (press once to start, again to stop)
 local record =
