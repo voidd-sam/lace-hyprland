@@ -80,6 +80,8 @@ hl.window_rule({
 	match = { class = "bluetui" },
 	float = true,
 	size = { 440, 540 },
+	center = true,
+	stay_focused = true,
 })
 
 --nmtui popup window
@@ -88,6 +90,7 @@ hl.window_rule({
 	match = { class = "nmtui" },
 	float = true,
 	size = { 500, 600 },
+	stay_focused = true,
 })
 
 hl.window_rule({
